@@ -1,0 +1,26 @@
+2026-03-06 23:18:39,305 ERROR trading_bot credentials_error Missing BINANCE_API_KEY or BINANCE_API_SECRET
+2026-03-06 23:34:50,042 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1772820290041, 'recvWindow': 5000, 'signature': '0dd3eb842d339ecc2295c3eee06db40b0b11a86b65c4723458d53a8df0b8bf71'}
+2026-03-06 23:34:51,175 INFO trading_bot api_response status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-03-06 23:34:51,175 ERROR trading_bot order_error API error (401): {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-06 23:35:14,578 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'price': 90000.0, 'timeInForce': 'GTC', 'timestamp': 1772820314578, 'recvWindow': 5000, 'signature': '738cfe9f38cb23dd3fb8de7f88be1922f69a19b516e194b65f17b6f84b7e3520'}
+2026-03-06 23:35:15,478 INFO trading_bot api_response status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-03-06 23:35:15,479 ERROR trading_bot order_error API error (401): {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-06 23:41:51,503 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1772820711501, 'recvWindow': 5000, 'signature': '4d41f26044c45e486b01df0bb46031d1a5022dacc8782a658424245366e3df6e'}
+2026-03-06 23:41:52,938 INFO trading_bot api_response status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-03-06 23:41:52,938 ERROR trading_bot order_error API error (401): {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-06 23:44:44,344 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1772820884343, 'recvWindow': 5000, 'signature': '7cbdc4768181f71608890c3d47ba533ecd2ec0720cbd6b08175772ec0fc3aeb8'}
+2026-03-06 23:44:45,212 INFO trading_bot api_response status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-03-06 23:44:45,213 ERROR trading_bot order_error API error (401): {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-06 23:45:21,667 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1772820921665, 'recvWindow': 5000, 'signature': '2d77a767d88cd380ecf7dadc5f065ba6da48fde123af7121fe7e618304f456ec'}
+2026-03-06 23:45:22,509 INFO trading_bot api_response status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-06 23:45:22,509 ERROR trading_bot order_error API error (401): {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-03-06 23:52:16,740 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1772821336738, 'recvWindow': 5000, 'signature': '155d79f851908858ea3a71be50f26393d3f668e1449d7b88d000e2d5f4b7b2c7'}
+2026-03-06 23:52:17,990 INFO trading_bot api_response status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-06 23:52:17,992 ERROR trading_bot order_error API error (401): {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-03-06 23:52:25,416 INFO trading_bot api_request method=POST url=https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'price': 90000.0, 'timeInForce': 'GTC', 'timestamp': 1772821345416, 'recvWindow': 5000, 'signature': '3a3ca0e578ddaef9d4da078a21075798a4c09482c61be25e442e8478b29d112d'}
+2026-03-06 23:52:26,252 INFO trading_bot api_response status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-06 23:52:26,252 ERROR trading_bot order_error API error (401): {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-03-07 00:14:24,491 INFO trading_bot simulated_request symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-03-07 00:14:24,492 INFO trading_bot simulated_response {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': '0.001', 'orderId': 2664491, 'updateTime': 1772822664491} {'orderId': 2664491, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '0'}
+2026-03-07 00:14:37,274 INFO trading_bot simulated_request symbol=BTCUSDT side=SELL type=LIMIT quantity=0.001 price=90000.0
+2026-03-07 00:14:37,274 INFO trading_bot simulated_response {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': '0', 'price': '90000.0', 'orderId': 2677274, 'updateTime': 1772822677274} {'orderId': 2677274, 'status': 'NEW', 'executedQty': '0', 'avgPrice': None}
